@@ -22,6 +22,9 @@ Webを中心とした技術の文献を輪読します。
 - jQuery
 - ECMAScript
 
+## 日付と担当
+[Index](https://github.com/butchi/web-standard/wiki/Index)
+
 ## 参考資料
 - [Web標準仕様 日本語訳一覧](http://standards.mitsue.co.jp/resources/w3c/)
 - [IETFとRFC - JPNIC](https://www.nic.ad.jp/ja/tech/rfc-jp.html)
