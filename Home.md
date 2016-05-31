@@ -18,7 +18,7 @@ Webを中心とした技術の文献を輪読します。
 - MDN
 - ISO
 - （有用な）APIドキュメント
-- （有用な）npm・ライブラリのReadme
+- （有用な）npm・ライブラリのドキュメント
 - jQuery
 - ECMAScript
 
