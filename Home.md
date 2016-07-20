@@ -34,6 +34,17 @@ Webを中心とした技術の文献を輪読します。
 ## 日付と担当
 [Index](https://github.com/butchi/web-standard/wiki/Index)
 
+## 発表の流れ
+基本的には発表者の自由ですが、パターンとしては
+
+- 作成資料の重要な部分をピックアップしながら流し読み
+
+- 5分〜15分でプレゼン資料を作って発表
+
+- 事前・勉強会内で各々資料を読んでディスカッション
+
+などです。
+
 ## 参考資料
 - [Web標準仕様 日本語訳一覧](http://standards.mitsue.co.jp/resources/w3c/)
 - [IETFとRFC - JPNIC](https://www.nic.ad.jp/ja/tech/rfc-jp.html)
