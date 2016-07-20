@@ -13,7 +13,7 @@
 
 ## オススメ:
 
-### 標準仕様系
+### 標準規格系
 - [RFC 4648 - The Base16, Base32, and Base64 Data Encodings](https://tools.ietf.org/html/rfc4648) （Base64）
 - [ISO 3166 - Wikipedia](https://ja.wikipedia.org/wiki/ISO_3166) （ローカライゼーション）
 - [RFC 3986 - Uniform Resource Identifier (URI): Generic Syntax](https://tools.ietf.org/html/rfc3986) （URI）
