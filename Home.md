@@ -57,6 +57,8 @@ Webを中心とした技術の文献を輪読します。
 
 案件ブラッシュアップ会のような流れが想像しやすいのでは。
 
+発表するテーマは1つ前の輪読会までに確定させてください。
+
 ## 参考資料
 - [Web標準仕様 日本語訳一覧](http://standards.mitsue.co.jp/resources/w3c/)
 - [IETFとRFC - JPNIC](https://www.nic.ad.jp/ja/tech/rfc-jp.html)
